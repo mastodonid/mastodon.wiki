@@ -1,4 +1,3 @@
-Title:
 **"The Ecosystem Is Moving" when "The People Are Moving"**
 
 
