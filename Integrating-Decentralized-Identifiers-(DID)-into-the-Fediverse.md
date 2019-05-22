@@ -1,6 +1,3 @@
-**"The Ecosystem Is Moving" when "The People Are Moving"**
-
-
 Christopher Lemmer-Webber (co-auther of ActivityPub) stated in his RWoT5 paper:
 
 > ActivityPub implementations at the present moment rely on HTTPS as their transport, which in turn relies on two centralized systems: DNS and SSL certificate authorities. Is there any way to bring self-sovereignty to the federated social web?
@@ -58,7 +55,8 @@ Adding DIDs to actor profiles could simply look like this:
      "liked": "https://social.example/alyssa/liked/"}
 ```
 
+The solution to Zooko's triangle is to create links between multiple representations. Such that an identity representation is given by the composition of several independent ID schemes.
 
-
+**"The Ecosystem Is Moving" when "The People Are Moving"**
 
 
