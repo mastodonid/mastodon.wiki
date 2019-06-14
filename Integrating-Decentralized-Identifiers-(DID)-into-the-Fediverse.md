@@ -21,19 +21,20 @@ Our approach is to make using DIDs in ActivityPub an optional feature that is fu
 
 What does that offer?
 
-- **verification of accounts**, [similar to keybase or blogs](https://github.com/tootsuite/mastodon/pull/10414) but free of a centralized authority.
-- **persistence & discoverability**
-  - DIDs are built to persist - they could live longer than DNS service endpoints or the first mastodon accounts/servers, by pointing the DID document to a new account
+- _verification of accounts_, [similar to keybase or blogs](https://github.com/tootsuite/mastodon/pull/10414) but free of a centralized authority.
+- _persistence & discoverability_
+  - DIDs are built to persist - they could live longer than DNS service endpoints or the first mastodon accounts/servers, by pointing the DID document to a new account (the DID always stays the same, even when service pointers change)
   - DIDs can be used to exchange contact information and point to various services/accounts like a mastodon account: https://uniresolver.io/#did:sov:builder:9xsh5imsp9UMVbsX4sn2Cz
-- **migration of accounts**: already partly solved without DIDs, but DIDs could be an additional trigger for a 'move' activity that even works when the old server is not available anymore https://github.com/tootsuite/mastodon/issues/177#issuecomment-455547349
+- _migration of accounts_: already partly solved without DIDs, but DIDs could be an additional trigger for a 'move' activity that even works when the old server is not available anymore https://github.com/tootsuite/mastodon/issues/177#issuecomment-455547349
+
+Moxie famously claimed "Ecosystem Is Moving", we would like to add "Ecosystem Is Moving When The People Are Moving" :)
 
 
----
+**Our Questions:**
 
-What do you think about it, do you have any objections?
-We would like to align our efforts with the current work on the 'migrate account' functionality.
+**What do you think about it, do you have any objections? We would like to align our efforts with the current work on the 'migrate account' functionality.**
 
-Our first step would be to store DIDs in actor profiles. Is there any problem to store them in the "also_known_as" list? Are there any incompatibilities with the planned migrate functionality?
+**Our first step would be to store DIDs in actor profiles. Is there any problem to store them in the "also_known_as" list? Are there any incompatibilities with the planned migrate functionality?**
 
 
 
@@ -54,9 +55,3 @@ Adding DIDs to actor profiles could simply look like this:
      "following": "https://social.example/alyssa/following/",
      "liked": "https://social.example/alyssa/liked/"}
 ```
-
-The solution to Zooko's triangle is to create links between multiple representations. Such that an identity representation is given by the composition of several independent ID schemes.
-
-**"The Ecosystem Is Moving" when "The People Are Moving"**
-
-
